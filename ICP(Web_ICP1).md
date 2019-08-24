@@ -5,5 +5,11 @@ Made the repo on github.
 ![repo photo](file:///C:/Users/snugent/Pictures/school/REPO%20PHOto.PNG)
 
 Next I found the folder on my computer and added all the folders for the class.
+
+![folders](file:///C:/Users/snugent/Pictures/school/Repo%20screenshot.PNG)
  
 I then added my demo.txt to my documentation folder, and index.html to the source folder. I added those to github desktop and pushed them to my repository.
+
+![github screenshot](file:///C:/Users/snugent/Pictures/school/RepoScreenshot2.PNG)
+
+and now my repo is populated and i can push my source code and documentation whenever i want. 
